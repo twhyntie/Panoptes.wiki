@@ -1,6 +1,6 @@
 # Panoptes Data Model
 
-TODO: Add a Link a Diagram
+![Panoptes class diagram](https://raw.githubusercontent.com/zooniverse/Panoptes/master/doc/class_diagram/panoptes_static_structure.png)
 
 Panoptes handles three main tasks:
 * Creating and Managing Projects
