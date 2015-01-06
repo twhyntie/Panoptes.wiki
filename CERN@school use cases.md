@@ -2,7 +2,7 @@ This wiki page aims to outline a number of use cases for non-standard use of the
 
 ##Use cases
 
-* [[Designing a classification scheme for a new dataset]].
+* [[Designing a classification scheme for a new dataset on a local VM]].
 
 ##Useful links
 
