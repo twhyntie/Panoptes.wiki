@@ -6,7 +6,7 @@ The API documentation is located at <http://docs.panoptes.apiary.io/>.
 
 # Use cases
 
-* [[CERN@school use cases]] - use cases for schools-based citizen science projects (including but not limited to CERN@school).
+* [[CERN@school use cases]] - use cases for schools-based citizen science projects (including but not limited to [CERN@school](http://cernatschool.web.cern.ch)).
 
 #Useful links
 
