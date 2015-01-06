@@ -24,11 +24,11 @@ A local instance of **Panoptes** is used to iteratively develop a _new_ workflow
 
 ##Networking
 
-* No local networking should be required - everything should run on the local laptop. Access to the internet is available for logging in to the Zooniverse.
+* No local networking should be required - everything should run on the local laptop (on the **VM**). Access to the internet is available for logging in to the Zooniverse.
 
 ##Inputs
 
-* The **test dataset**: a set of cluster images - typically O(100) images, nothing more than O(100MB) in total. This will be provided.
+* The **test dataset**: a set of cluster images - typically O(100) images, nothing more than O(100MB) in total. This will be provided by the **User**.
 
 ##Processes
 
@@ -40,3 +40,8 @@ The **User** should be able to:
 * View the results of running a given **workflow** for a given **dataset**;
 * Delete the **classification set** for a givenb **workflow**;
 * Edit the **workflow** - either creating a new one or editing a previous one.
+
+##Outputs
+
+* A **final workflow** ready for use in a production **Panoptes** project;
+* A view of the **classification set** for the **test dataset** from the ** final workflow** - ideally via the D3 web interface (running locally).
