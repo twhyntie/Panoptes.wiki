@@ -1,5 +1,13 @@
 # Panoptes
 
-An API for support Citizen Science Crowdsourcing. 
+**Panoptes** is an Application Programming Interface (API) designed to support **Citizen Science Crowdsourcing** with Galaxy Zoo-type research projects. 
 
-API docs are located at http://docs.panoptes.apiary.io/
+The API documentation is located at <http://docs.panoptes.apiary.io/>.
+
+# Use cases
+
+* [[CERN@school use cases]] - use cases for schools-based citizen science projects (including but not limited to CERN@school).
+
+#Useful links
+
+* [The Zooniverse](https://www.zooniverse.org/).
