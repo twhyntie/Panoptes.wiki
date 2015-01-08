@@ -103,6 +103,25 @@ Stopping zookeeper ... STOPPED
 
 You'll want to start **Zookeeper** before you try running **Panoptes**.
 
+###Redis
+
+####Installation
+Installing **Redis** is a little more involved, so it's worth looking at the excellent guide [here](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-redis). Don't forget to run `make test` and `sudo make install`, as well as the `utils/install_server.sh` script.
+
+####The Redis server
+If you've followed the instructions, the **Redis** server should be running on the default port 6379. You can check this with:
+
+```
+$ sudo service redis_6379 status
+[sudo] password for [your username]: 
+Redis is running ([the process ID])
+```
+
+###Kafka
+
+####Installation
+Again, the installation is a little more involved so we recommend following this guide [here](http://czcodezone.blogspot.co.uk/2014/11/setup-kafka-in-single-machine-running.html).
+
 ##The Panoptes Application
 
 ##Useful links
