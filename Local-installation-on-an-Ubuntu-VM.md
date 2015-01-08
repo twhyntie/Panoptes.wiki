@@ -176,7 +176,13 @@ Run **Panoptes** as a Rails app by starting the server:
 $ rails s
 ```
 
-Then access <http://localhost:3000> on your web browser to view the app running.
+Then access <http://localhost:3000> on your web browser to view the app running. You should see something like the image below:
+
+![The Panoptes app running in the web browser.](http://cernatschool.web.cern.ch/sites/cernatschool.web.cern.ch/files/panoptes-running-browser-mk01.jpg)
+
+_Panoptes running in the web browser_.
+
+**WHAT'S NEXT?**
 
 
 ##Useful links
