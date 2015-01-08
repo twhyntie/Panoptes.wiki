@@ -119,8 +119,13 @@ Redis is running ([the process ID])
 
 ###Kafka
 
-####Installation
-Again, the installation is a little more involved so we recommend following this guide [here](http://czcodezone.blogspot.co.uk/2014/11/setup-kafka-in-single-machine-running.html).
+####Installation and setup
+Again, the installation is a little more involved so we recommend following this guide [here](http://czcodezone.blogspot.co.uk/2014/11/setup-kafka-in-single-machine-running.html). Once installed and configured to run with Zookeeper, start the server with:
+
+```
+$ cd $KAFKA_HOME
+$ bin/kafka-server-start.sh config/server.properties &
+```
 
 ##The Panoptes Application
 
