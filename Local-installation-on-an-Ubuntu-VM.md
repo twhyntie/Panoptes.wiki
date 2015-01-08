@@ -58,6 +58,51 @@ template1=# GRANT ALL PRIVILEGES ON DATABASE panoptes_development to panoptes;
 
 (_We will configure **Panoptes** to use this database later_.)
 
+###Apache Zookeeper
+[Zookeeper](http://zookeeper.apache.org/) (from [Apache](http://apache.org/) - and otherwise unrelated to Galaxy Zoo!) is a service that manages distributed systems. As **Panoptes** uses multiple services, you'll need an instance of Zookeeper running to keep everything in check. Below you will find how to install and run Zookeeper on your machine.
+
+####Installation
+Following the handy instructions [here](http://czcodezone.blogspot.sg/2014/11/setup-zookeeper-on-single-machine.html), you can install Zookeeper to your preferred directory `$ZK_HOME` with:
+
+```bash
+$ cd $ZK_HOME
+$ wget http://mirror.nus.edu.sg/apache/zookeeper/zookeeper-3.4.6/zookeeper-3.4.6.tar.gz
+$ tar xvf zookeeper-3.4.6.tar.gz
+```
+
+You may wish to add the environment variable `$ZK_HOME` to your `~/.bashrc` file for convenience.
+
+####Configuration
+The default configuration provided with Zookeeper should be fine, so create a copy of the sample configuration file called `conf/zoo.cfg` with:
+
+```bash
+$ cd $ZK_HOME
+$ cp conf/zoo_sample.cfg conf/zoo.cfg
+```
+
+####The Zookeeper service
+You can start, check the status of, and stop the Zookeeper service (with the default port 2181) with:
+
+```bash
+$ cd $ZK_HOME
+$ bin/zkServer.sh start
+JMX enabled by default
+Using config: $ZK_HOME/bin/../conf/zoo.cfg
+Starting zookeeper ... STARTED
+$ bin/zkServer.sh status
+JMX enabled by default
+Using config: $ZK_HOME/bin/../conf/zoo.cfg
+Mode: standalone
+$ bin/zkServer.sh stop
+JMX enabled by default
+Using config: $ZK_HOME/bin/../conf/zoo.cfg
+Stopping zookeeper ... STOPPED
+```
+
+(_Note: `$ZK_HOME` will be replaced with the actual path in your output_.)
+
+You'll want to start **Zookeeper** before you try running **Panoptes**.
+
 ##The Panoptes Application
 
 ##Useful links
