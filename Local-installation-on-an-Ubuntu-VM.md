@@ -140,6 +140,45 @@ $ git clone https://github.com/zooniverse/Cellect.git
 
 ##The Panoptes Application
 
+###Getting the code
+Choose a suitable location for your **Panoptes** instance, with the environment variable `$PANOPTES_HOME`, and clone the repository:
+
+```bash
+$ cd $PANOPTES_HOME
+$ git clone https://github.com/zooniverse/Panoptes.git
+```
+
+Alternatively, you can fork the repository.
+
+###Configuration
+
+The configuration files will need changing to reflect that everything is running locally (on `localhost`):
+
+* `config/cellect.yml`: change `zookeeper` to `localhost`;
+* `config/social.yml`: _no changes required - yet_...
+* `config/aws.yml`: An Amazon Web Services (AWS) S3 bucket is required for the subject set. Add your ID, secret key, bucket name and path to the subject set in this configuration file;
+* `config/kafka.yml`: change `kafka` to `localhost`;
+* `config/redis.yml`: change `redis` to `localhost`;
+* `config/secrets.yml`: _no changes required_;
+* `config/sidekiq.yml`: _no changes required_.
+
+###Before running
+Before you can run **Panoptes**, you'll need to migrate the database with the following command:
+
+```bash
+$ rake db:migrate RAILS_ENV=development
+```
+
+###Running
+Run **Panoptes** as a Rails app by starting the server:
+
+```bash
+$ rails s
+```
+
+Then access <http://localhost:3000> on your web browser to view the app running.
+
+
 ##Useful links
 
 * [The Panoptes GitHub repository](https://github.com/zooniverse/Panoptes);
