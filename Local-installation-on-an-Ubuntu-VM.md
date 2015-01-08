@@ -127,6 +127,17 @@ $ cd $KAFKA_HOME
 $ bin/kafka-server-start.sh config/server.properties &
 ```
 
+###Cellect
+
+####Getting the code
+Clone the **Cellect** code with the following (choose a suitable location for `$CELLECT_HOME`):
+```
+$ cd $CELLECT_HOME
+$ git clone https://github.com/zooniverse/Cellect.git
+```
+
+**MORE TO FOLLOW**
+
 ##The Panoptes Application
 
 ##Useful links
